@@ -1,0 +1,336 @@
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('../src/assets/fonts/Tajawal-ExtraLight.ttf');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('../src/assets/fonts/Tajawal-Light.ttf');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('../src/assets/fonts/Tajawal-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('../src/assets/fonts/Tajawal-Medium.ttf');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('../src/assets/fonts/Tajawal-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('../src/assets/fonts/Tajawal-ExtraBold.ttf');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('../src/assets/fonts/Tajawal-Black.ttf');
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+
+
+@import "tailwindcss";
+
+@theme {
+--font-sans: "Tajawal", ui-sans-serif, system-ui, sans-serif;
+--color-primary:#BC2025;
+--color-secondry:#E8B92C;
+}
+
+body {
+  font-family: var(--font-sans);
+   background-color: #F7F7F7;
+
+}
+
+#root {
+
+}
+
+.logo {
+
+}
+
+.container{
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 2rem;
+  padding-left: 2rem;
+  max-width: 1400px;
+}
+
+
+/* custom-loader.css */
+
+.custom-loader {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 8px solid transparent; /* base border */
+  border-right-color: hsl(var(--primary), 1); /* spinning color */
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(1turn);
+  }
+}
+
+
+/* .swiper-button-prev::after,
+.swiper-button-next::after {
+  color: #BC2025;
+  font-size: 20px !important;
+} */
+
+@media (min-width: 640px) {
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 22px !important;
+      color: #BC2025;
+  }
+}
+
+   /* Mobile specific styles */
+        @media (max-width: 767px) {
+          .swiper-button-prev:after,
+          .swiper-button-next:after {
+            font-size: 14px !important;
+            color: #bc2025 !important;
+          }
+        }
+
+@media (min-width: 1024px) {
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 25px !important;
+    color: #BC2025; 
+  }
+}
+
+ .swiper-pagination-bullet {
+          background: #d1d5db !important; /* default: light gray */
+          opacity: 1;
+             width: 9px !important;
+          height: 9px !important;
+      
+        }
+        .swiper-pagination-bullet-active {
+          background: #bc2025 !important; /* active bullet */
+           width: 11px !important;
+          height: 11px !important;
+        }
+        .swiper-button-prev:after,
+        .swiper-button-next:after {
+          font-size: 22px !important;
+          font-weight: bold !important;
+          color: #bc2025 !important;
+        }
+        .swiper-button-prev,
+        .swiper-button-next {
+          top: 40% !important;
+          color: #bc2025 !important;
+        }
+        .slider-container {
+  padding: 1rem;
+}
+
+/* Make all thumbnails semi-transparent */
+.swiper-thumb img {
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+/* Active thumbnail full opacity */
+.swiper-slide-thumb-active img {
+  opacity: 1;
+}
+
+
+.slider-label {
+  font-weight: bold;
+  font-size: 24px;
+  color: #bc2025;
+}
+
+.price {
+  font-weight: normal;
+}
+
+.custom-slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(
+    to right,
+    #bc2025 0%,
+    #bc2025 var(--progress),
+    #e8eef7 var(--progress),
+    #e8eef7 100%
+  );
+  outline: none;
+  margin-top: 10px;
+  position: relative;
+}
+
+/* Chrome */
+.custom-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background: #e8b92c;
+  border: 4px solid #bc2025;
+  margin-top: -14px; /* Align with track */
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+
+/* Firefox */
+.custom-slider::-moz-range-thumb {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background: #e8b92c;
+  border: 4px solid #bc2025;
+  cursor: pointer;
+}
+
+/* Track for Firefox */
+.custom-slider::-moz-range-track {
+  height: 12px;
+  border-radius: 6px;
+  background: #e8eef7;
+}
+
+/* Update the track fill dynamically using JS */
+
+
+.AccordionRoot {
+	border-radius: 6px;
+	/* width: 300px; */
+	background-color: var(--mauve-6);
+	box-shadow: 0 2px 10px var(--black-a4);
+}
+
+.AccordionItem {
+	overflow: hidden;
+	margin-top: 1px;
+}
+
+.AccordionItem:first-child {
+	margin-top: 0;
+	border-top-left-radius: 4px;
+	border-top-right-radius: 4px;
+}
+
+.AccordionItem:last-child {
+	border-bottom-left-radius: 4px;
+	border-bottom-right-radius: 4px;
+}
+
+.AccordionItem:focus-within {
+	position: relative;
+	z-index: 1;
+	box-shadow: 0 0 0 2px var(--mauve-12);
+}
+
+.AccordionHeader {
+	display: flex;
+}
+
+.AccordionTrigger {
+	font-family: inherit;
+	background-color: transparent;
+	padding: 0 20px;
+	height: 45px;
+	flex: 1;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 15px;
+	line-height: 1;
+	color: var(--violet-11);
+	box-shadow: 0 1px 0 var(--mauve-6);
+	background-color: white;
+}
+
+.AccordionTrigger:hover {
+	background-color: var(--mauve-2);
+}
+
+.AccordionContent {
+	overflow: hidden;
+	font-size: 15px;
+}
+.AccordionContent[data-state="open"] {
+	animation: slideDown 300ms cubic-bezier(0.87, 0, 0.13, 1);
+}
+.AccordionContent[data-state="closed"] {
+	animation: slideUp 300ms cubic-bezier(0.87, 0, 0.13, 1);
+}
+
+.AccordionContentText {
+	padding: 15px 20px;
+}
+
+/* .AccordionChevron {
+	color: var(--violet-10);
+	transition: transform 300ms cubic-bezier(0.87, 0, 0.13, 1);
+}
+.AccordionTrigger[data-state="open"] > .AccordionChevron {
+	transform: rotate(180deg);
+} */
+
+@keyframes slideDown {
+	from {
+		height: 0;
+	}
+	to {
+		height: var(--radix-accordion-content-height);
+	}
+}
+
+@keyframes slideUp {
+	from {
+		height: var(--radix-accordion-content-height);
+	}
+	to {
+		height: 0;
+	}
+}
+
+.no-tailwind {
+  all: revert !important; /* resets to browser defaults */
+}
+
+
+
+
+        
